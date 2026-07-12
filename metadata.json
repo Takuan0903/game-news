@@ -1,0 +1,6 @@
+{
+  "name": "Game Info Tracker",
+  "description": "販売されている最新のゲーム情報やニュース、評価、セール情報を検索・閲覧できるAI搭載ゲームダッシュボード",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
